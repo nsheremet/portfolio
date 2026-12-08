@@ -69,6 +69,20 @@
         {{ end }}
       </section>
 
+      {{ with .Params.links }}
+        <section class="collection-links" aria-labelledby="collection-links-heading">
+          <h2 id="collection-links-heading">Published in</h2>
+          <ul>
+            {{ range . }}
+              {{ if not (and .title .url) }}
+                {{ errorf "collection %q: every links entry needs a title and a url" $.File.Path }}
+              {{ end }}
+              <li><a href="{{ .url }}">{{ .title }}</a></li>
+            {{ end }}
+          </ul>
+        </section>
+      {{ end }}
+
       <dialog class="viewer" data-viewer aria-label="Photo viewer">
         <div class="viewer-stage" data-viewer-stage>
           <form method="dialog">

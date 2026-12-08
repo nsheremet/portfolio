@@ -136,6 +136,11 @@ button[aria-busy="true"] { cursor: progress; }
 body[data-presentation="bw"] .gallery { grid-template-columns: repeat(2, minmax(0, 1fr)); }
 body[data-presentation="film"] .gallery { grid-template-columns: repeat(4, minmax(0, 1fr)); }
 @supports (display: grid-lanes) { .gallery { display: grid-lanes; } }
+.collection-links { max-width: 60ch; padding-bottom: var(--space-3xl); color: var(--muted); font-size: var(--text-sm); line-height: 1.65; }
+.collection-links h2 { font-family: var(--font-body); font-size: var(--text-sm); font-weight: 400; text-transform: none; letter-spacing: normal; }
+.collection-links ul { margin: var(--space-sm) 0 0; padding: 0; list-style: none; display: grid; gap: var(--space-xs); }
+.collection-links a { color: var(--foreground); text-decoration: underline; text-decoration-color: var(--line); text-underline-offset: 0.25em; overflow-wrap: anywhere; }
+.collection-links a:hover { color: var(--signal); text-decoration-color: currentColor; }
 .empty-state { padding-block: var(--space-3xl); color: var(--muted); }
 
 .site-footer { display: flex; flex-wrap: wrap; align-items: baseline; justify-content: space-between; gap: var(--space-lg); padding-block: var(--space-2xl); border-top: 1px solid var(--line); color: var(--muted); font-size: var(--text-sm); }

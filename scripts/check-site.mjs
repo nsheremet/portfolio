@@ -52,6 +52,10 @@ try {
       assert.ok(gallery.includes(hook), `Viewer hook remains: ${hook}`);
     }
     assert.ok(gallery.includes('method="dialog"'), "Native dialog close form remains");
+    const hub = readFileSync(join(destination, "collections/ukrainian-educational-hub-cambridge/index.html"), "utf8");
+    for (const url of ["https://www.cambridgeindependent.co.uk/news/mp-and-mayor-speak-at-opening-of-ukrainian-educational-hub-i-9484029/", "https://www.maiaklighthouse.media/uk/ukrainian-educational-hub-cambridge-ua/"]) {
+      assert.ok(hub.includes(`href="${url}"`), `Hub article is linked: ${url}`);
+    }
 
     const cssTag = [...home.matchAll(/<link\b[^>]*>/g)].map(([tag]) => attributes(tag)).find((tag) => tag.rel === "stylesheet");
     const css = readFileSync(join(destination, cssTag.href.slice(prefix.length)), "utf8");

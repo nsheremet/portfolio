@@ -47,12 +47,16 @@ captions:
 # Optional when visible caption is not a useful image description:
 alt:
   02.jpg: Fishing boats disappearing into dense harbour fog.
+# Optional; listed under "Published in" below the photographs:
+links:
+  - title: "Harbour Gazette: Winter on the coast"
+    url: https://example.com/winter-coast/
 ---
 
 Optional collection introduction.
 ```
 
-Captions are optional and also provide image alternative text. Use the optional `alt` map when a visible caption is not descriptive. Build fails when a caption or alt filename does not match a photo.
+Captions are optional and also provide image alternative text. Use the optional `alt` map when a visible caption is not descriptive. Build fails when a caption or alt filename does not match a photo, or when a `links` entry lacks a `title` or `url`.
 
 ## Check the site
 
