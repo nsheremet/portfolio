@@ -4,19 +4,19 @@ date: 2026-12-08
 presentation: bw
 cover: 11.jpg
 captions:
-  01.jpg: One
-  02.jpg: Two
-  03.jpg: Three
-  04.jpg: Four
-  05.jpg: Five
-  06.jpg: Six
-  07.jpg: Seven
-  08.jpg: Eight
-  09.jpg: Nine
-  10.jpg: Ten
-  11.jpg: Eleven
-  12.jpg: Twelve
-  13.jpg: Thirteen
+  01.jpg: In the glass
+  02.jpg: Walk
+  03.jpg: Out of focus
+  04.jpg: Curious legs
+  05.jpg: Routine
+  06.jpg: Breakfast
+  07.jpg: Eyes
+  08.jpg: Hobby box
+  09.jpg: Self-portrait
+  10.jpg: Timeless
+  11.jpg: Through the viewfinder
+  12.jpg: Old camera
+  13.jpg: Hand
 alt:
   01.jpg: The photographer in near-darkness, his face turned to one side and faintly lit across the glasses and beard, wearing a dark padded jacket.
   02.jpg: The photographer seen from behind, pushing a pushchair along a foggy avenue of trees over a path scattered with fallen leaves.
