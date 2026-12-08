@@ -33,4 +33,4 @@ alt:
   13.jpg: An open hand held up in near-darkness, palm towards the camera, with a dark ring on one finger.
 ---
 
-Thirteen black-and-white self-portraits made between late October and early December 2026. Some show a face; more show hands, a coffee cup, a kitchen floor, a cat crossing the room, and a reflection caught in the ground glass of an old camera.
+I was ill for two weeks in autumn 2026 and stayed at home. They were also my first two weeks on ADHD medication, while the dose was still being worked out. Kids don't give you time off for being sick, so the days carried on as usual. I took these during that time.
