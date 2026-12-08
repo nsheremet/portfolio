@@ -45,4 +45,4 @@ alt:
   19.jpg: Woman in a cream coat with a leather bag strap over her shoulder gazing into the distance, under a long string of glowing bulbs at dusk.
 ---
 
-Nineteen colour portraits made on one October afternoon. A playground swing, a bench beneath red berries and a brick wall hold the last of the daylight; by the final frames strings of bulbs have taken over.
+These are of my wife. Our child was at grandma's, and for a few hours it was just the two of us again.
