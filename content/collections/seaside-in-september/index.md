@@ -33,4 +33,4 @@ alt:
   13.jpg: View over gardens and a road of cars to a crowded promenade, with a ship on calm sea beyond.
 ---
 
-Thirteen black-and-white photographs made in a little over an hour on one September day. Deep contrast and bright water follow a seafront at ease: café tables, sailing boats, a dachshund, and the names on a war memorial.
+A little over an hour by the sea, one day in September. Summer was nearly over and nobody was in a hurry. Neither was I.

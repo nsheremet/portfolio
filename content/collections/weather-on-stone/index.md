@@ -25,4 +25,4 @@ alt:
   09.jpg: Dark peak with cloud gathering around its summit and patches of snow on the lower slopes.
 ---
 
-Nine black-and-white studies of mountain, moor and open water, made between 2021 and 2025 from the ground and from the air. The land stays still; the light and cloud do the moving.
+The land does not move, so I watch what moves over it. Made between 2021 and 2025, from the ground and from the air. Standing in front of something that old is a relief: it asks nothing of you.

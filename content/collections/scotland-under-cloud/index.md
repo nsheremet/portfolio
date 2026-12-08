@@ -37,4 +37,4 @@ alt:
   15.jpg: Large cloud sitting on a mountain above dark forest and pale grassland, with a patch of blue sky to the right.
 ---
 
-Fifteen colour photographs from a few days in Scotland in March 2025. Cold teal skies and low cloud press down on rust-coloured hills, wet rock and still lochs, with the odd road, wire and dachshund passing through.
+A few days in Scotland in March 2025. The cloud never really lifted, and after a while I stopped wanting it to. It was cold, quiet and very big, and I felt small in a way I had been missing.

@@ -15,4 +15,4 @@ alt:
   L1009165.jpg: Cyclist riding through a strip of sunlight beside a textured stone wall with arched recesses.
 ---
 
-Nine black-and-white street studies made during a Leica M11 test drive. Stone and shadow hold each frame while passing figures and small gestures briefly animate the city.
+A Leica M11 on loan, and a city I thought I knew. Carrying a camera that wasn't mine made me slow down and look at Cambridge like a stranger. Most of what I saw was over in a second.

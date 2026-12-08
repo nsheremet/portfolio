@@ -23,4 +23,4 @@ alt:
   08.jpg: Stack of weathered timber frames and a coil of white pipe beside a mound of earth and rubble at the edge of dark scrub.
 ---
 
-Eight black-and-white frames from the margins of places, made between 2020 and 2026. Sea defences, field edges and roadside hills: the unremarkable ground where one kind of land gives way to another.
+I keep stopping at the places where one thing ends and the next has not quite begun. Nobody goes there on purpose. I find them calm and a little lonely, and I like them for both. Made between 2020 and 2026.
