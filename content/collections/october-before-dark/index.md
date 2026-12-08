@@ -4,25 +4,25 @@ date: 2026-10-25
 presentation: color
 cover: 07.jpg
 captions:
-  01.jpg: Between the Chains
-  02.jpg: Ponytail in Profile
-  03.jpg: Gloved Hand on the Chain
-  04.jpg: One Foot on the Swing
-  05.jpg: Leaning on the Beam
-  06.jpg: Looking Off Through the Trees
-  07.jpg: Chin Up, Leaves Alight
-  08.jpg: Glance to the Light
-  09.jpg: Testing the Stump
-  10.jpg: Arms Out for Balance
-  11.jpg: Walking Out of the Shade
-  12.jpg: Mid-Stride on the Grass
-  13.jpg: Under the Low Branch
-  14.jpg: Reaching for the Berries
-  15.jpg: Looking Up at the Berries
-  16.jpg: Arms Along the Bench
-  17.jpg: First Lights
-  18.jpg: Smiling Past the Lamps
-  19.jpg: Festoon Lights at Dusk
+  01.jpg: One
+  02.jpg: Two
+  03.jpg: Three
+  04.jpg: Four
+  05.jpg: Five
+  06.jpg: Six
+  07.jpg: Seven
+  08.jpg: Eight
+  09.jpg: Nine
+  10.jpg: Ten
+  11.jpg: Eleven
+  12.jpg: Twelve
+  13.jpg: Thirteen
+  14.jpg: Fourteen
+  15.jpg: Fifteen
+  16.jpg: Sixteen
+  17.jpg: Seventeen
+  18.jpg: Eighteen
+  19.jpg: Nineteen
 alt:
   01.jpg: Woman with a fair ponytail sitting on a playground swing between its dark chains, looking at the camera with a slight smile, in a cream wool coat over a pale ribbed roll-neck.
   02.jpg: Woman on a swing seen in profile, her fair ponytail falling over the collar of a cream wool coat, smiling as she looks out of frame against dark trees.

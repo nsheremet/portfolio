@@ -4,19 +4,19 @@ date: 2026-12-08
 presentation: bw
 cover: 11.jpg
 captions:
-  01.jpg: Profile in the Dark
-  02.jpg: Fog Along the Avenue
-  03.jpg: Camera Raised, Night Street
-  04.jpg: At the Cooker
-  05.jpg: Breakfast from Above
-  06.jpg: Black Coffee
-  07.jpg: Hands Over Eyes
-  08.jpg: Reaching Up
-  09.jpg: Face in Low Light
-  10.jpg: Cat and Blur
-  11.jpg: Self-Portrait, Ground Glass
-  12.jpg: At the Desk
-  13.jpg: Open Hand, Dark Ring
+  01.jpg: One
+  02.jpg: Two
+  03.jpg: Three
+  04.jpg: Four
+  05.jpg: Five
+  06.jpg: Six
+  07.jpg: Seven
+  08.jpg: Eight
+  09.jpg: Nine
+  10.jpg: Ten
+  11.jpg: Eleven
+  12.jpg: Twelve
+  13.jpg: Thirteen
 alt:
   01.jpg: The photographer in near-darkness, his face turned to one side and faintly lit across the glasses and beard, wearing a dark padded jacket.
   02.jpg: The photographer seen from behind, pushing a pushchair along a foggy avenue of trees over a path scattered with fallen leaves.
