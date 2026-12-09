@@ -32,7 +32,7 @@ content/collections/winter-coast/
 
 Use lowercase, zero-padded filenames to control photo order. Export in sRGB at roughly 2400–3000 px on the long edge; remove location metadata and keep RAW originals elsewhere.
 
-The homepage uses the newest collection's cover for its opening photograph. Collection previews and the gallery retain the photographs' full aspect ratios; only the desktop opening photograph is cropped to its frame.
+The homepage opens with the photograph named by `hero: <collection-folder>/<photo>` in `content/_index.md`; without it, the newest collection's cover is used. Collection previews and the gallery retain the photographs' full aspect ratios; only the desktop opening photograph is cropped to its frame.
 
 `index.md` contains YAML metadata and an optional Markdown introduction:
 

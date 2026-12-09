@@ -8,8 +8,15 @@
 
   <div class="portfolio-index container">
     <header class="portfolio-intro hero">
-      {{ range first 1 $collections.ByDate.Reverse }}
-        {{ with partial "collection-cover.html" . }}
+      {{ $hero := false }}
+      {{ with .Params.hero }}
+        {{ with site.GetPage (printf "/collections/%s" (path.Dir .)) }}{{ $hero = .Resources.GetMatch (path.Base $.Params.hero) }}{{ end }}
+        {{ if not $hero }}{{ errorf "homepage: hero %q not found; use <collection-folder>/<photo>" . }}{{ end }}
+      {{ else }}
+        {{ range first 1 $collections.ByDate.Reverse }}{{ $hero = partial "collection-cover.html" . }}{{ end }}
+      {{ end }}
+      {{ range slice $hero }}
+        {{ with . }}
           {{ $oriented := .Filter images.AutoOrient }}
           {{ $variants := partial "image-variants.html" (dict "image" $oriented "widths" (slice 480 900 1400) "maxWidth" 2000 "quality" 82) }}
           {{ $preview := index $variants (sub (len $variants) 1) }}

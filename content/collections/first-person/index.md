@@ -2,7 +2,7 @@
 title: First Person
 date: 2026-12-08
 presentation: bw
-cover: 09.jpg
+cover: 11.jpg
 captions:
   01.jpg: In the glass
   02.jpg: Walk
