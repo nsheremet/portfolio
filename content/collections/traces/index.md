@@ -1,7 +1,7 @@
 ---
 title: Traces
 date: 2026-10-01
-presentation: bw
+presentation: film
 cover: 05.jpg
 ---
 
