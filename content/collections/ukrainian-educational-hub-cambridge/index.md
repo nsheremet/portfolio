@@ -1,6 +1,6 @@
 ---
 title: Ukrainian Educational Hub, Cambridge
-date: 2026-10-01
+date: 2026-10-10
 presentation: color
 cover: 24.jpg
 links:

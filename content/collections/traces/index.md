@@ -1,6 +1,6 @@
 ---
 title: Traces
-date: 2026-12-09
+date: 2026-10-01
 presentation: bw
 cover: 05.jpg
 ---
