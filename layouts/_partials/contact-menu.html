@@ -1,0 +1,10 @@
+{{ with site.Params.contact }}
+<details class="contact-menu">
+  <summary>Contact</summary>
+  <ul class="contact-menu__panel">
+    {{ with site.Params.location }}<li><svg viewBox="0 0 24 24" aria-hidden="true" focusable="false"><path d="M12 21s-6-5.5-6-11a6 6 0 0 1 12 0c0 5.5-6 11-6 11z"/><circle cx="12" cy="10" r="2"/></svg><span class="visually-hidden">Location:</span> {{ . }}</li>{{ end }}
+    <li><svg viewBox="0 0 24 24" aria-hidden="true" focusable="false"><rect x="3" y="5" width="18" height="14" rx="1"/><path d="m3 7 9 6 9-6"/></svg><span class="visually-hidden">Email:</span> <a href="{{ . }}">{{ strings.TrimPrefix "mailto:" . }}</a></li>
+    {{ with site.Params.instagram }}<li><svg viewBox="0 0 24 24" aria-hidden="true" focusable="false"><rect x="3" y="3" width="18" height="18" rx="5"/><circle cx="12" cy="12" r="4"/><circle cx="17.5" cy="6.5" r="0.5"/></svg><span class="visually-hidden">Instagram:</span> <a href="https://www.instagram.com/{{ . }}/">@{{ . }}</a></li>{{ end }}
+  </ul>
+</details>
+{{ end }}

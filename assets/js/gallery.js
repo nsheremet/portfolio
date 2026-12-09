@@ -1,4 +1,16 @@
 (() => {
+  const menu = document.querySelector(".contact-menu");
+  if (menu) {
+    document.addEventListener("click", (event) => {
+      if (menu.open && !menu.contains(event.target)) menu.open = false;
+    });
+    document.addEventListener("keydown", (event) => {
+      if (event.key !== "Escape" || !menu.open) return;
+      menu.open = false;
+      menu.querySelector("summary").focus();
+    });
+  }
+
   const gallery = document.querySelector(".gallery");
   if (gallery && !CSS.supports("display", "grid-lanes")) {
     const items = [...gallery.querySelectorAll(".gallery-item")];

@@ -60,12 +60,12 @@
       {{ if .IsHome }}
         <nav class="site-nav" aria-label="Primary navigation">
           <a href="#collections">Work</a>
-          {{ with site.Params.contact }}<a href="{{ . }}">Contact</a>{{ end }}
+          {{ partial "contact-menu.html" . }}
         </nav>
       {{ else if or (not .IsHome) site.Params.contact }}
         <nav class="site-nav" aria-label="Primary navigation">
           {{ if not .IsHome }}<a href="{{ site.Home.RelPermalink }}">Index</a>{{ end }}
-          {{ with site.Params.contact }}<a href="{{ . }}">Contact</a>{{ end }}
+          {{ partial "contact-menu.html" . }}
         </nav>
       {{ end }}
     </header>
@@ -74,10 +74,11 @@
     </main>
     <footer class="site-footer container">
       {{ if not .IsHome }}<span class="site-footer__mark" aria-hidden="true">N|S</span>{{ end }}
-      <p>© {{ now.Year }} {{ site.Title }}{{ if .IsHome }}<span class="site-footer__role">Photographer</span>{{ end }}</p>
+      <p>© {{ now.Year }} {{ site.Title }}<span class="site-footer__role">{{ if .IsHome }}Photographer{{ with site.Params.location }}, {{ end }}{{ end }}{{ site.Params.location }}</span></p>
       <nav class="site-footer__nav" aria-label="Footer navigation">
         {{ if not .IsHome }}<a href="{{ site.Home.RelPermalink }}">Index</a>{{ end }}
         {{ with site.Params.contact }}<a href="{{ . }}">{{ strings.TrimPrefix "mailto:" . }}</a>{{ end }}
+        {{ with site.Params.instagram }}<a href="https://www.instagram.com/{{ . }}/" aria-label="Instagram: @{{ . }}">@{{ . }}</a>{{ end }}
         <a href="#top">Top</a>
       </nav>
     </footer>

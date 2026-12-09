@@ -84,12 +84,21 @@ button[aria-busy="true"] { cursor: progress; }
   transform: translateY(-200%);
 }
 .skip-link:focus { transform: none; }
+.visually-hidden { position: absolute; width: 1px; height: 1px; overflow: hidden; clip-path: inset(50%); white-space: nowrap; }
 .site-header { display: flex; align-items: center; justify-content: space-between; min-height: 80px; gap: var(--space-lg); }
 .site-header a { display: inline-flex; align-items: center; min-height: 44px; font-size: var(--text-sm); white-space: nowrap; }
 .site-mark { font-weight: 500; }
 .site-nav { display: flex; align-items: center; gap: var(--space-xl); }
 .site-nav a { color: var(--muted); }
 .site-nav a:hover { color: var(--signal); }
+.contact-menu { position: relative; }
+.contact-menu summary { display: inline-flex; align-items: center; min-height: 44px; color: var(--muted); font-size: var(--text-sm); white-space: nowrap; list-style: none; cursor: pointer; }
+.contact-menu summary::-webkit-details-marker { display: none; }
+.contact-menu summary:hover { color: var(--signal); }
+.contact-menu__panel { position: absolute; z-index: var(--z-dropdown); top: 100%; right: 0; width: max-content; max-width: calc(100vw - 2 * var(--gutter)); margin: 0; padding: var(--space-sm) var(--space-md); border: 1px solid var(--line); background: var(--color-paper-2); color: var(--foreground); font-size: var(--text-sm); list-style: none; }
+.contact-menu__panel li { display: flex; align-items: center; gap: var(--space-sm); min-height: 44px; }
+.contact-menu__panel svg { flex: none; width: 20px; height: 20px; color: var(--muted); fill: none; stroke: currentColor; stroke-width: 1.5; stroke-linecap: round; stroke-linejoin: round; }
+.contact-menu__panel a { color: var(--foreground); white-space: normal; overflow-wrap: anywhere; }
 
 .portfolio-intro { position: relative; display: grid; align-items: end; min-height: min(820px, calc(100svh - 104px)); isolation: isolate; background: var(--color-paper-2); }
 .portfolio-intro__image { position: absolute; z-index: -2; inset: 0; }

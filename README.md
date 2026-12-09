@@ -16,7 +16,7 @@ hugo server --buildDrafts --renderToMemory
 
 Open <http://localhost:1313/>.
 
-Edit `content/_index.md` to change the homepage biography. Add `contact: mailto:you@example.com` under `params` in `hugo.yaml` to show the header contact link.
+Edit `content/_index.md` to change the homepage biography. Add `contact: mailto:you@example.com` under `params` in `hugo.yaml` to show the header contact menu; `location` and `instagram` (handle without `@`) there fill that menu and the footer.
 
 ## Add a collection
 

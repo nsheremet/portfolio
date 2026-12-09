@@ -30,6 +30,9 @@ try {
         assert.ok(html.includes(`href="#${anchor}"`), `${anchor} navigation remains`);
       }
       assert.ok(html.includes('href="mailto:ukrainianwithcamera@gmail.com"'), "Contact link remains");
+      assert.ok(html.includes('href="https://www.instagram.com/n.azarko/"'), "Instagram link remains");
+      assert.ok(html.includes("Cambridge, UK"), "Location remains");
+      assert.ok(html.includes(`<details class="contact-menu">`), "Contact menu remains");
       assert.ok(/<link[^>]+rel="stylesheet"/.test(html), "Stylesheet is linked");
       assert.ok(/<script[^>]+src=/.test(html), "Gallery script is linked");
       for (const match of html.matchAll(/\b(?:src|href)="(\/[^"\s]*)"/g)) {
